@@ -5,3 +5,5 @@
 `pg_restore.exe -U postgres -d dvdrental dvdrental.tar`
 
 где **-u** пользователь, а **-d** имя БД
+
+Структура таблицы описана [здесь](https://dev.mysql.com/doc/sakila/en/sakila-structure.html), но это не точно.
